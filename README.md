@@ -15,6 +15,7 @@ Central hub indexing my data-audit toolkits, profiling notebooks, layered Python
 | **Gestionale Ristorante** | Modular CLI restaurant management app with layered architecture (`models`, `services`, `cli`, `utils`, `data`) and automated tests (`Python`, `OOP`, `CLI`) | [Repo ↗](https://github.com/nataliamardare4/gestionale-ristorante) |
 | **Fuzzy Spiaggia** | Layered CLI beach-club booking system with Werkzeug password hashing, role-based access (`admin` / `user`), and domain exceptions (`Python`, `SQLite`, `Werkzeug`) | [Repo ↗](https://github.com/nataliamardare4/fuzzy-spiaggia-lab) |
 | **WebTraining** | Multi-page dark-tech web learning site with custom SVG logo, level badges, sign-up form, and animated binary background (`HTML5`, `CSS3`, `Flexbox`, `Grid`) | [Repo ↗](https://github.com/nataliamardare4/webtraining) |
+| **Search & Demand Audit Dashboard** | Interactive overview of search demand, coverage states, and regime divergences (`HTML/JS`, `CSV`) | [Repo ↗](https://nataliamardare4.github.io/dca-italy-dashboard) | 
 
 ## How to Navigate
 - **Data Audits & Quality:** Start with *Search Blindspot Lab*, *EU Cities Profiling*, and *EU Air Quality Profiling*.
